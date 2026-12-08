@@ -15,7 +15,7 @@ engine.register_module(
     SpreadsheetReconciliation()
 )
 
-results = engine.run(["file_a.xlsx", "file_b.xlsx"])
+results = engine.run(["esperado.csv", "recebido.csv"])
 
 for name, result in results.items():
     print(f"Module: {name}")
