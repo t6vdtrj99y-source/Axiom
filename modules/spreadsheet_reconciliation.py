@@ -26,10 +26,14 @@ class SpreadsheetReconciliation(BaseModule):
             else:
                 chaves.append(chave)
             
+            primeira = set(self.Dictionaries[0])
+            segunda = set(self.Dictionaries[1])
+            sobressalentes = segunda - primeira
 
         if self.Dictionaries[0] != self.Dictionaries[1]:
             print(chaves)
             print(chaves_faltantes)
+            print(sobressalentes)
             return ModuleResult(
                 status="success",
                 data={},
